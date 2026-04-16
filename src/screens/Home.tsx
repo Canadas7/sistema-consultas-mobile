@@ -16,7 +16,7 @@ export default function Home({ navigation }: any) {
 
   async function carregarConsultas() {
     const consultasSalvas = await obterConsultas();
-    setConsultas(consultasSalvas);
+    setConsultas(consultasSalvas || []);
   }
 
   async function confirmarConsulta(consultaId: number) {
