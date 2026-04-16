@@ -8,7 +8,7 @@ import styles from "../styles/home.styles";
 import {
   Text,
   View,
-  StyleSheet,
+  
   TouchableOpacity,
   ScrollView,
 } from "react-native";
